@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "https://loxala.com",
+  "sourceRead": "2026-12-29T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 118,
+  "perkOpens": 90,
+  "registeredUsers": 118,
+  "livePerks": 68,
+  "monthlyVisitors": 324,
+  "monthlyOpens": 0,
+  "catalogueCount": 10,
+  "top": [
+    [
+      "www.coloala.com/support",
+      750
+    ],
+    [
+      "branding color psychology",
+      240
+    ],
+    [
+      "tongo fintech hiring designers",
+      170
+    ]
+  ],
+  "issues": [
+    {
+      "id": "cookie-policy-empty",
+      "severity": "high",
+      "url": "https://loxala.com/legal/cookie-policy",
+      "title": "Cookie Policy page has no content",
+      "titleKo": "쿠키 정책 페이지 본문이 비어 있음",
+      "reproduce": "Open https://loxala.com/legal/cookie-policy and read the page body (the cookie banner on the site links to it).",
+      "reproduceKo": "https://loxala.com/legal/cookie-policy 를 열고 본문을 확인합니다(사이트 쿠키 배너가 이 페이지를 연결).",
+      "observed": "The page renders only the heading \"Cookie Policy\", \"On this page\" and \"Back to top\" and then the site footer. No cookie categories, purposes or opt-out text are present, while every page loads the Enzuzo cookie bar script.",
+      "observedKo": "페이지에는 \"Cookie Policy\" 제목과 \"On this page\", \"Back to top\"만 렌더되고 곧바로 푸터가 나옵니다. 쿠키 분류·목적·거부 방법 문구가 전혀 없는데, 모든 페이지에서 Enzuzo 쿠키 배너 스크립트는 로드됩니다.",
+      "impact": "A visitor who clicks the cookie banner link lands on an empty legal page, which undermines the trust positioning and creates avoidable cookie-consent compliance risk.",
+      "impactKo": "쿠키 배너 링크를 누른 방문자가 빈 법적 고지 페이지를 보게 되어 \"신뢰\"를 내세우는 포지셔닝에 금이 가고, 불필요한 쿠키 동의 컴플라이언스 리스크가 생깁니다.",
+      "recommendation": "Add the actual cookie policy text (categories, purposes, retention, opt-out) or relink the banner to a populated section of the privacy policy, and add a content check so an empty legal page cannot ship.",
+      "recommendationKo": "실제 쿠키 정책 본문(분류·목적·보존 기간·거부 방법)을 채우거나 배너 링크를 개인정보 처리방침의 해당 섹션으로 바꾸고, 빈 법적 페이지가 배포되지 않도록 콘텐츠 검사를 추가하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "signup-loading-placeholder",
+      "severity": "medium",
+      "url": "https://loxala.com/signup",
+      "title": "Sign-up page ships only a loading placeholder",
+      "titleKo": "회원가입 페이지 첫 응답이 로딩 문구뿐임",
+      "reproduce": "Request https://loxala.com/signup and view the initial HTML text before JavaScript runs (view-source or a throttled connection).",
+      "reproduceKo": "https://loxala.com/signup 의 첫 HTML을 자바스크립트 실행 전에 확인합니다(소스 보기 또는 느린 연결).",
+      "observed": "The first HTML contains the role choice (client / freelancer) and the line \"Loading the sign-up form…\"; the actual form is only mounted client-side, so on a slow connection the page shows a loading message.",
+      "observedKo": "첫 HTML에는 역할 선택(고객/프리랜서)과 \"Loading the sign-up form…\" 문구만 있고 실제 가입 폼은 클라이언트에서 마운트됩니다. 느린 연결에서는 로딩 문구가 그대로 보입니다.",
+      "impact": "The highest-intent step in the funnel depends on JavaScript; slow or failed script loads leave a dead end with no form and no fallback, directly hurting activation.",
+      "impactKo": "퍼널에서 의도가 가장 높은 단계가 자바스크립트에 의존합니다. 스크립트가 늦거나 실패하면 폼도 대체 안내도 없이 막혀 활성화 전환에 직접 타격을 줍니다.",
+      "recommendation": "Server-render the sign-up form (or at least the email/password fields) and replace the loading text with an inline form plus a no-JS fallback message.",
+      "recommendationKo": "가입 폼(최소한 이메일·비밀번호 입력란)을 서버에서 렌더하고, 로딩 문구 대신 인라인 폼과 자바스크립트 미지원 안내를 두세요.",
+      "screenshot": null
+    },
+    {
+      "id": "no-pricing-page",
+      "severity": "medium",
+      "url": "https://loxala.com/earnings-framework",
+      "title": "No pricing page; fees are split across four different pages",
+      "titleKo": "요금 페이지가 없고 수수료 안내가 네 곳으로 분산됨",
+      "reproduce": "Open https://loxala.com/pricing and https://loxala.com/plans (both return 404), then find the fees on the homepage FAQ, /earnings-framework, /help/client/payments-invoicing/payment-methods-and-commission-rates and /loxala-points.",
+      "reproduceKo": "https://loxala.com/pricing 와 https://loxala.com/plans 를 열면 둘 다 404입니다. 수수료는 홈 FAQ, /earnings-framework, 결제 수수료 도움말 문서, /loxala-points 에 나뉘어 있습니다.",
+      "observed": "Both /pricing and /plans return 404. The client-side 4.2% service fee appears on the homepage and in a Help Center article, the $5 withdrawal fee and the 0% commission on /earnings-framework, and the 0.5% Loxala Points rebate on /loxala-points.",
+      "observedKo": "/pricing 과 /plans 모두 404입니다. 고객 4.2% 서비스 수수료는 홈과 도움말 문서에, $5 출금 수수료와 0% 수수료는 /earnings-framework 에, 0.5% Loxala Points 적립은 /loxala-points 에 따로 적혀 있습니다.",
+      "impact": "Buyers comparing marketplaces look for one pricing URL; a 404 there forces them to piece fees together and makes the offer look less transparent than the \"no hidden fees\" claim.",
+      "impactKo": "마켓플레이스를 비교하는 구매자는 요금 URL 하나를 찾습니다. 그곳이 404면 요금을 여기저기서 짜맞춰야 하고, \"숨은 수수료 없음\"이라는 주장보다 덜 투명해 보입니다.",
+      "recommendation": "Publish a single /pricing page that puts the 4.2% client fee, the $5 withdrawal fee, the 0% freelancer commission and Loxala Points side by side with a worked example, and link it from the header and footer.",
+      "recommendationKo": "4.2% 고객 수수료, $5 출금 수수료, 프리랜서 0%, Loxala Points를 계산 예시와 함께 한 화면에 담은 /pricing 페이지를 만들고 헤더와 푸터에서 연결하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "withdrawal-fee-two-dates",
+      "severity": "low",
+      "url": "https://loxala.com",
+      "title": "Withdrawal-fee rule is explained with two start dates in one sentence",
+      "titleKo": "출금 수수료 규칙이 한 문장에 두 날짜로 설명됨",
+      "reproduce": "Read the fee lines on the homepage, /earnings-framework and /find-jobs.",
+      "reproduceKo": "홈, /earnings-framework, /find-jobs 의 수수료 문구를 읽습니다.",
+      "observed": "The same sentence repeats on several pages: \"Each withdrawal to your bank costs a flat $5.00, from the day you join if you joined on or after November 24, 2026, and from December 28, 2026 if you joined before.\" A first-time visitor reading \"Free to join\" has to work out which date applies to them.",
+      "observedKo": "여러 페이지에 같은 문장이 반복됩니다. \"은행 출금은 건당 $5.00이며, 2026년 11월 24일 이후 가입자는 가입일부터, 그 전 가입자는 2026년 12월 28일부터 적용됩니다.\" \"무료 가입\"을 읽은 신규 방문자는 두 날짜 중 어느 것이 자신에게 해당하는지 직접 따져야 합니다.",
+      "impact": "The fee is small but the wording makes the pricing feel conditional and hard to parse at the moment of comparison.",
+      "impactKo": "금액은 작지만 문구 때문에 요금이 조건부처럼 느껴지고 비교하는 순간에 이해하기 어렵습니다.",
+      "recommendation": "State the rule that applies to a new signup only (flat $5 per withdrawal) and move the legacy-member grandfathering note to a footnote or the help article.",
+      "recommendationKo": "신규 가입자에게 적용되는 규칙(출금 건당 $5 정액)만 본문에 쓰고, 기존 회원 유예 안내는 각주나 도움말 문서로 옮기세요.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "payout countries",
+      "labelKo": "정산 가능 국가",
+      "display": "118",
+      "value": 118,
+      "sourceUrl": "https://loxala.com/find-jobs",
+      "quote": "Loxala pays out to your own bank account through Stripe, our payment partner, in 118 countries."
+    },
+    {
+      "label": "open jobs",
+      "labelKo": "공개 구인 공고",
+      "display": "90",
+      "value": 90,
+      "sourceUrl": "https://loxala.com/find-jobs",
+      "quote": "90 newest jobs"
+    },
+    {
+      "label": "freelancers",
+      "labelKo": "공개 프로필 프리랜서",
+      "display": "68",
+      "value": 68,
+      "sourceUrl": "https://loxala.com/find-freelancer",
+      "quote": "Show all 68 freelancers"
+    },
+    {
+      "label": "fields",
+      "labelKo": "서비스 분야",
+      "display": "Six",
+      "value": 6,
+      "sourceUrl": "https://loxala.com",
+      "quote": "Six fields. One standard."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "payout countries",
+    "registeredUsersKo": "정산 가능 국가",
+    "perkOpensEn": "open jobs",
+    "perkOpensKo": "공개 구인 공고",
+    "livePerksEn": "freelancers",
+    "livePerksKo": "공개 프로필 프리랜서",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

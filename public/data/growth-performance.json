@@ -1,0 +1,80 @@
+{
+  "collectedAt": "2026-12-29",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/loxala-com",
+  "crosscheck": "https://www.similarweb.com/website/loxala.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-11",
+      "visits": 324,
+      "mom": 0
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      28.8
+    ],
+    [
+      "Search",
+      "검색",
+      22.1
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      12.1
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      9.6
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      8.9
+    ],
+    [
+      "Social",
+      "소셜",
+      8.3
+    ],
+    [
+      "Email",
+      "이메일",
+      5.2
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      3
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      2.1
+    ]
+  ],
+  "countries": [],
+  "engagement": {
+    "durationSeconds": 0,
+    "pagesPerVisit": 1.19,
+    "bounceRate": 33
+  },
+  "funnelSource": "https://wellfound.com/jobs/5377289-growth-marketing-manager",
+  "terms": "https://loxala.com/earnings-framework",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/loxala.com/overview/"
+  },
+  "targets": {
+    "visits": 50000,
+    "bounceRate": 30,
+    "referralAI": 8
+  },
+  "baselineVisits": 324
+}

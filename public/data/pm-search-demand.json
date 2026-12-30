@@ -1,0 +1,126 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-29",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top Freelance Hiring Searches",
+    "ko": "인기 프리랜스 채용 검색어"
+  },
+  "note": "Avg. monthly U.S. searches for freelance hiring terms.",
+  "rows": [
+    {
+      "keyword": "freelance marketplace",
+      "keywordKo": "프리랜스 마켓플레이스",
+      "volume": 9900,
+      "display": "9,900"
+    },
+    {
+      "keyword": "ai automation services",
+      "keywordKo": "AI 자동화 서비스",
+      "volume": 4400,
+      "display": "4,400"
+    },
+    {
+      "keyword": "freelance website designer",
+      "keywordKo": "프리랜스 웹 디자이너",
+      "volume": 2400,
+      "display": "2,400"
+    },
+    {
+      "keyword": "python developer hire",
+      "keywordKo": "파이썬 개발자 채용",
+      "volume": 1900,
+      "display": "1,900"
+    },
+    {
+      "keyword": "hire graphic designer",
+      "keywordKo": "그래픽 디자이너 채용",
+      "volume": 1600,
+      "display": "1,600"
+    },
+    {
+      "keyword": "hire freelancer",
+      "keywordKo": "프리랜서 채용",
+      "volume": 1000,
+      "display": "1,000"
+    },
+    {
+      "keyword": "hire a virtual assistant",
+      "keywordKo": "가상 비서 채용",
+      "volume": 880,
+      "display": "880"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "ai workflow automation",
+      "volume": 3600,
+      "reason": "AI services sub-term; row budget is 7"
+    },
+    {
+      "keyword": "freelance web developer",
+      "volume": 1000,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "top freelancing website",
+      "volume": 1600,
+      "reason": "marketplace discovery term; row budget is 7"
+    },
+    {
+      "keyword": "hire a web designer",
+      "volume": 1300,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "freelance projects",
+      "volume": 1300,
+      "reason": "freelancer-side intent; row budget is 7"
+    },
+    {
+      "keyword": "hire illustrator",
+      "volume": 880,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "react developer for hire",
+      "volume": 720,
+      "reason": "row budget is 7"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "ai automation",
+      "volume": 33100,
+      "reason": "broad tooling category; the buyer intent sits in ai automation services (4,400)"
+    },
+    {
+      "keyword": "virtual assistant",
+      "volume": 246000,
+      "reason": "broad consumer/AI-assistant phrase, not freelance hiring"
+    },
+    {
+      "keyword": "fiverr freelance",
+      "volume": 3600,
+      "reason": "competitor brand name; category terms only"
+    },
+    {
+      "keyword": "fiverr similar sites",
+      "volume": 1300,
+      "reason": "competitor brand name; category terms only"
+    }
+  ],
+  "seeds": [
+    "freelance marketplace",
+    "hire freelancer",
+    "freelance developer",
+    "freelance jobs",
+    "ai automation"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-29. Category terms only; no brand names.",
+  "show": 7
+}

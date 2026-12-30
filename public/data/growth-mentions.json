@@ -1,0 +1,647 @@
+{
+  "checkedAt": "2026-12-29",
+  "contentPages": [
+    [
+      "Freelance Marketplace: Hire Verified Freelancers & Find Work | Loxala",
+      "Loxala 홈: 검증된 프리랜서 채용·구직 마켓플레이스",
+      "https://loxala.com"
+    ],
+    [
+      "Find Freelancers and Hire Remote Talent | Loxala",
+      "프리랜서 찾기·원격 인재 채용",
+      "https://loxala.com/find-freelancer"
+    ],
+    [
+      "Find Remote Freelance Jobs Online by Country | Loxala",
+      "국가별 원격 프리랜스 일감 찾기",
+      "https://loxala.com/find-jobs"
+    ],
+    [
+      "0% Commission for Freelancers: Keep 100% of Earnings | Loxala",
+      "프리랜서 수수료 0%·수익 전액 수령 안내",
+      "https://loxala.com/earnings-framework"
+    ],
+    [
+      "Trust & Safety: Escrow Payments & Verified Freelancers | Loxala",
+      "신뢰·안전: 에스크로 결제와 신원 검증",
+      "https://loxala.com/trust-safety"
+    ],
+    [
+      "Skill Matcher — Jobs find you | Loxala",
+      "Skill Matcher: 일감이 나를 찾아오는 매칭",
+      "https://loxala.com/skill-matcher"
+    ],
+    [
+      "Enterprise Freelance Talent: Hire Freelancers at Scale | Loxala",
+      "엔터프라이즈: 대규모 프리랜서 채용",
+      "https://loxala.com/enterprise"
+    ],
+    [
+      "Hire Programming & IT Talent | Loxala",
+      "프로그래밍·IT 인재 채용",
+      "https://loxala.com/hire/programming-it"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Lemon.io",
+      "price": "—",
+      "free": [
+        "Vetted marketplace for hiring remote software developers and AI/ML engineers for startups.",
+        "스타트업이 검증된 원격 소프트웨어 개발자와 AI·ML 엔지니어를 채용하는 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://lemon.io/",
+      "note": [
+        "Vetted marketplace for hiring remote software developers and AI/ML engineers for startups.",
+        "스타트업이 검증된 원격 소프트웨어 개발자와 AI·ML 엔지니어를 채용하는 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Kwork",
+      "price": "—",
+      "free": [
+        "Fixed-price freelance services marketplace built on packaged \"kwork\" gigs from sellers across design, development, marketing and writing.",
+        "디자인·개발·마케팅·글쓰기 전 분야의 판매자가 패키지 상품(kwork)을 파는 고정가 프리랜서 서비스 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://kwork.com/",
+      "note": [
+        "Fixed-price freelance services marketplace built on packaged \"kwork\" gigs from sellers across design, development, marketing and writing.",
+        "디자인·개발·마케팅·글쓰기 전 분야의 판매자가 패키지 상품(kwork)을 파는 고정가 프리랜서 서비스 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Designhill",
+      "price": "—",
+      "free": [
+        "Crowdsourced design and freelance marketplace where clients run design contests and hire designers, writers and developers.",
+        "고객이 디자인 공모전을 열고 디자이너·작가·개발자를 채용하는 크라우드소싱 디자인·프리랜서 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://designhill.com/",
+      "note": [
+        "Crowdsourced design and freelance marketplace where clients run design contests and hire designers, writers and developers.",
+        "고객이 디자인 공모전을 열고 디자이너·작가·개발자를 채용하는 크라우드소싱 디자인·프리랜서 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Malt",
+      "price": "—",
+      "free": [
+        "European freelance marketplace connecting companies with independent consultants, developers and creatives.",
+        "기업과 독립 컨설턴트·개발자·크리에이티브를 연결하는 유럽 프리랜서 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://malt.com/",
+      "note": [
+        "European freelance marketplace connecting companies with independent consultants, developers and creatives.",
+        "기업과 독립 컨설턴트·개발자·크리에이티브를 연결하는 유럽 프리랜서 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Braintrust",
+      "price": "Talent: zero platform fees; clients: Talk to Sales (custom)",
+      "free": [
+        "Vetted talent marketplace and AI-hiring platform; talent pays zero platform fees and enterprise buyers talk to sales.",
+        "검증된 인재 마켓플레이스 겸 AI 채용 플랫폼으로, 인재 측 플랫폼 수수료가 0%이고 기업은 영업팀과 협의합니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.usebraintrust.com/pricing",
+      "note": [
+        "Vetted talent marketplace and AI-hiring platform; talent pays zero platform fees and enterprise buyers talk to sales.",
+        "검증된 인재 마켓플레이스 겸 AI 채용 플랫폼으로, 인재 측 플랫폼 수수료가 0%이고 기업은 영업팀과 협의합니다."
+      ]
+    },
+    {
+      "name": "Twine",
+      "price": "Standard $0/mo (service fee from 5%); Business $139.99 per project",
+      "free": [
+        "Freelance marketplace for creative, video, audio, marketing and engineering talent with a free Standard plan and a managed Business plan.",
+        "크리에이티브·영상·오디오·마케팅·엔지니어링 인재를 위한 프리랜서 마켓플레이스로, 무료 Standard 요금제와 매니지드 Business 요금제가 있습니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.twine.net/pricing",
+      "note": [
+        "Freelance marketplace for creative, video, audio, marketing and engineering talent with a free Standard plan and a managed Business plan.",
+        "크리에이티브·영상·오디오·마케팅·엔지니어링 인재를 위한 프리랜서 마켓플레이스로, 무료 Standard 요금제와 매니지드 Business 요금제가 있습니다."
+      ]
+    },
+    {
+      "name": "PeoplePerHour",
+      "price": "—",
+      "free": [
+        "UK-founded freelance marketplace for projects and hourly work across design, development, marketing and writing.",
+        "디자인·개발·마케팅·글쓰기 전반의 프로젝트와 시간제 일감을 다루는 영국 출신 프리랜서 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://peopleperhour.com/",
+      "note": [
+        "UK-founded freelance marketplace for projects and hourly work across design, development, marketing and writing.",
+        "디자인·개발·마케팅·글쓰기 전반의 프로젝트와 시간제 일감을 다루는 영국 출신 프리랜서 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Fiverr",
+      "price": "—",
+      "free": [
+        "Productized freelance services marketplace where buyers order packaged \"gigs\" at fixed prices.",
+        "패키지 상품(긱)을 정가로 주문하는 상품화된 프리랜서 서비스 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fiverr.com/",
+      "note": [
+        "Productized freelance services marketplace where buyers order packaged \"gigs\" at fixed prices.",
+        "패키지 상품(긱)을 정가로 주문하는 상품화된 프리랜서 서비스 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Upwork",
+      "price": "—",
+      "free": [
+        "Largest general freelance marketplace: hourly and fixed-price contracts, talent escrow and matching.",
+        "시간제·고정가 계약과 에스크로, 매칭 기능을 갖춘 최대 규모의 종합 프리랜서 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://upwork.com/",
+      "note": [
+        "Largest general freelance marketplace: hourly and fixed-price contracts, talent escrow and matching.",
+        "시간제·고정가 계약과 에스크로, 매칭 기능을 갖춘 최대 규모의 종합 프리랜서 마켓플레이스."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "The end of freelance web development",
+        "The end of freelance web development"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50732864",
+      "note": [
+        "The most-discussed freelance story on Hacker News in H2 2026 (635 points, 538 comments), about AI eating entry-level freelance web work.",
+        "2026년 하반기 해커뉴스에서 가장 많이 논의된 프리랜서 글(635점, 댓글 538개). AI가 초급 프리랜스 웹 개발 일감을 잠식한다는 내용이다."
+      ]
+    },
+    {
+      "title": [
+        "Work at the Frontier: AI's effect on freelance work",
+        "Work at the Frontier: AI's effect on freelance work"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50443838",
+      "note": [
+        "Discussion of how AI tools are shifting demand and pricing for freelance work.",
+        "AI 도구가 프리랜스 일감 수요와 단가를 어떻게 바꾸는지 다룬 토론이다."
+      ]
+    },
+    {
+      "title": [
+        "How to Freelance Now?",
+        "How to Freelance Now?"
+      ],
+      "url": "https://news.ycombinator.com/item?id=49856000",
+      "note": [
+        "Ask-HN style thread on how freelancers are finding work now; 20 comments.",
+        "요즘 프리랜서들이 어떻게 일감을 찾는지 묻는 스레드(댓글 20개)."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/loxalainc",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/loxalainc",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/loxalainc/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/people/Loxala/100089040512144/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@loxalainc",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/loxala.com",
+      "kind": [
+        "Review profile (claimed Jun 2025, 0 reviews, 0.0)",
+        "리뷰 프로필(2025년 6월 소유권 확인, 리뷰 0건, 평점 0.0)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Put only matching jobs on each category page",
+        "카테고리 페이지에 맞는 공고만 노출"
+      ],
+      "body": [
+        "The public React freelance jobs page claims 60 open React jobs, but only 8 listing titles are React while Vue.js, Angular, Node.js and Next.js briefs fill the rest, and 23 of the 60 were posted the same day. A job seeker arriving from a skill search sees mismatched work.",
+        "공개 리액트 프리랜스 공고 페이지는 리액트 공고 60건을 내세우지만 제목 기준 리액트는 8건뿐이고 뷰·앵귤러·노드·넥스트 공고가 나머지를 채우며, 60건 중 23건이 같은 날 올라왔다. 기술 검색으로 들어온 구직자는 맞지 않는 공고를 보게 된다."
+      ],
+      "hypothesis": [
+        "Filtering each category page to matching-skill briefs and rewriting its title and intro will raise job-page clicks and signups from organic job traffic.",
+        "카테고리 페이지를 맞는 기술 공고만 보이게 거르고 제목·도입부를 다시 쓰면 오거나이닉 공고 유입의 클릭과 가입이 늘어난다."
+      ],
+      "test": [
+        "Split the React and Python category pages 50/50 for three weeks: current listing mix against skill-filtered listings with a rewritten title and intro.",
+        "리액트·파이썬 카테고리 페이지를 3주간 반반으로 나눠 현재 목록과 기술 필터를 적용하고 제목·도입부를 고친 목록을 비교한다."
+      ],
+      "kpi": [
+        "Organic landing-to-signup rate on category pages",
+        "카테고리 페이지의 오거나이닉 방문 대비 가입률"
+      ],
+      "guardrail": [
+        "Organic clicks to job detail pages must not fall",
+        "공고 상세 페이지로 가는 오거나이닉 클릭이 줄지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "seo-category-relevance",
+          "job-listing-quality"
+        ],
+        "reviewTopics": [
+          "job relevance"
+        ],
+        "pages": [],
+        "keywords": [
+          "react freelance jobs",
+          "react developer jobs"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Own the brand search for Loxala",
+        "로잘라 브랜드 검색 결과 장악"
+      ],
+      "body": [
+        "Google autocomplete for loxala returns loxalate, a medication, while loxala plus a space suggests is loxala legit, loxala company and loxala linkedin. The Trustpilot profile claimed in Jun 2025 still shows 0 reviews and a 0.0 score, so brand searchers meet a drug name and an unanswered trust question.",
+        "구글 자동완성에서 loxala를 치면 약 이름인 loxalate가 먼저 나오고, loxala 뒤에 공백을 두면 is loxala legit, loxala company, loxala linkedin이 뜬다. 2025년 6월 등록된 트러스트파일럿 프로필은 리뷰 0건, 점수 0.0이라 브랜드 검색자는 약 이름과 답 없는 신뢰 질문을 만난다."
+      ],
+      "hypothesis": [
+        "An official is Loxala legit answer page with fee, escrow and verification facts plus Organization schema will win brand queries and lift branded signups.",
+        "수수료·에스크로·인증 사실을 담은 공식 신뢰 답변 페이지와 조직 스키마를 두면 브랜드 검색어를 가져오고 브랜드 가입이 늘어난다."
+      ],
+      "test": [
+        "Publish the answer page with FAQ and Organization schema, then compare brand-query clicks and branded signup rate for 30 days against the prior 30 days.",
+        "FAQ와 조직 스키마를 넣은 답변 페이지를 낸 뒤 30일간 브랜드 검색 클릭과 브랜드 가입률을 직전 30일과 비교한다."
+      ],
+      "kpi": [
+        "Branded search clicks and branded signup rate",
+        "브랜드 검색 클릭과 브랜드 경유 가입률"
+      ],
+      "guardrail": [
+        "Bounce rate on the new page stays below the site average",
+        "새 페이지 이탈률이 사이트 평균을 넘지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "brand-serp-ambiguity"
+        ],
+        "reviewTopics": [
+          "trust"
+        ],
+        "pages": [],
+        "keywords": [
+          "loxala",
+          "is loxala legit",
+          "loxala reviews"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Show the 4.2% fee before checkout",
+        "결제 전에 4.2% 수수료를 먼저 보여 주기"
+      ],
+      "body": [
+        "Clients pay a 4.2% service fee on every payment and freelancers pay a flat $5.00 per bank withdrawal, with the withdrawal fee starting Dec 28, 2026 for earlier members. These fees sit late in the journey while the site drew about 324 visits in Nov 2026 (Vaneform estimate), so each abandoned payment is costly.",
+        "고객은 결제마다 4.2% 서비스 수수료를, 프리랜서는 출금마다 5달러 정액 수수료를 낸다. 기존 회원 출금 수수료는 2026년 12월 28일부터 적용된다. 수수료 안내가 여정 뒤쪽에 있는데 2026년 11월 방문은 약 324회(밴폼 추정)라 결제 이탈 하나가 크다."
+      ],
+      "hypothesis": [
+        "Showing the fee breakdown on the job post and payment screens will cut checkout drop-off and fee-related questions.",
+        "공고와 결제 화면에 수수료 내역을 먼저 보여 주면 결제 이탈과 수수료 문의가 줄어든다."
+      ],
+      "test": [
+        "50/50 split on the payment screen for two weeks: fee shown upfront against the current placement.",
+        "결제 화면을 2주간 반반으로 나눠 수수료를 앞에 보여 주는 안과 현재 위치를 비교한다."
+      ],
+      "kpi": [
+        "Payment completion rate",
+        "결제 완료율"
+      ],
+      "guardrail": [
+        "Fee-related support contacts must not rise",
+        "수수료 관련 문의가 늘지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-fee-clarity"
+        ],
+        "reviewTopics": [
+          "fees",
+          "withdrawals"
+        ],
+        "pages": [],
+        "keywords": [
+          "loxala fees",
+          "freelance service fee"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Collect the first client reviews",
+        "첫 고객 리뷰 모으기"
+      ],
+      "body": [
+        "Trustpilot lists a claimed Loxala profile from Jun 2025 with 0 reviews and a 0.0 score, and search suggestions already ask is loxala legit. A marketplace that asks clients to fund escrow has no third-party proof on the review sites buyers check.",
+        "트러스트파일럿에는 2025년 6월 등록된 로잘라 프로필이 있지만 리뷰 0건, 점수 0.0이고 검색 자동완성은 이미 is loxala legit를 묻는다. 고객에게 에스크로 선입금을 요구하는 마켓플레이스치고 구매자가 보는 리뷰 사이트에 제3자 증거가 없다."
+      ],
+      "hypothesis": [
+        "Inviting every client who releases escrow to leave a review will produce the first 25 reviews and lift trust-led signups.",
+        "에스크로를 풀어 준 고객 모두에게 리뷰를 부탁하면 첫 25건이 쌓이고 신뢰 기반 가입이 늘어난다."
+      ],
+      "test": [
+        "Email invite to all clients with an approved contract for 30 days against the prior 30 days, with the same invite on the work-approval screen.",
+        "승인된 계약이 있는 모든 고객에게 30일간 메일로 요청하고 업무 승인 화면에도 같은 요청을 띄워 직전 30일과 비교한다."
+      ],
+      "kpi": [
+        "Reviews collected and review-page visits",
+        "모은 리뷰 수와 리뷰 페이지 방문"
+      ],
+      "guardrail": [
+        "No selective or incentivised review requests",
+        "선별적이거나 대가를 건 리뷰 요청은 하지 않는다"
+      ],
+      "evidence": {
+        "audit": [
+          "social-proof"
+        ],
+        "reviewTopics": [
+          "trust",
+          "social proof"
+        ],
+        "pages": [],
+        "keywords": [
+          "loxala reviews",
+          "is loxala legit"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Test an affiliate landing page",
+        "제휴 전용 랜딩 페이지 테스트"
+      ],
+      "body": [
+        "Loxala's affiliate page advertises up to 70% commission, $5,000 in milestone bonuses and monthly payouts on the 1st. The program exists, but the site offers no dedicated page speaking to freelance writers and career coaches who could send freelancers.",
+        "로잘라 제휴 페이지는 최대 70% 커미션, 5천 달러 마일스톤 보너스, 매월 1일 정산을 내세운다. 프로그램은 있지만 프리랜서를 보내 줄 작가·커리어 코치에게 맞춘 전용 페이지는 없다."
+      ],
+      "hypothesis": [
+        "A landing page aimed at freelance writers and career coaches will recruit more active affiliates than the general referral page.",
+        "프리랜서 작가와 커리어 코치를 겨냥한 랜딩 페이지가 일반 추천 페이지보다 활발한 제휴자를 더 많이 모은다."
+      ],
+      "test": [
+        "Two-week test with 200 visitors per side: current referral page against a partner page for writers and coaches.",
+        "양쪽 200명씩 2주간 현재 추천 페이지와 작가·코치용 파트너 페이지를 비교한다."
+      ],
+      "kpi": [
+        "Affiliate signups and referred visits",
+        "제휴 가입 수와 추천 유입"
+      ],
+      "guardrail": [
+        "Commission spend stays inside the referral budget",
+        "커미션 지출이 추천 예산 안에 머물러야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "affiliate-positioning"
+        ],
+        "reviewTopics": [],
+        "pages": [],
+        "keywords": [
+          "loxala affiliate",
+          "loxala referral"
+        ],
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Merge thin hire pages into guides",
+        "빈약한 채용 페이지를 가이드로 통합"
+      ],
+      "body": [
+        "The sitemap lists 533 hire pages and 89 freelance-jobs pages built from the same template, and only 11 URLs carry a lastmod date (10 in Dec 2026, one in Jun 2026). Category copy repeats the same benefits across fields, which invites near-duplicate pages.",
+        "사이트맵에는 같은 템플릿으로 만든 채용 페이지 533개와 직무 페이지 89개가 있고, lastmod가 붙은 URL은 11개뿐이다(2026년 12월 10개, 6월 1개). 카테고리 문구가 분야마다 같은 혜택을 반복해 중복 문서가 생기기 쉽다."
+      ],
+      "hypothesis": [
+        "Consolidating near-duplicate hire pages into fewer, deeper guides will raise indexation and average position for those queries.",
+        "비슷한 채용 페이지를 더 적고 깊은 가이드로 합치면 해당 검색어의 색인과 평균 순위가 오른다."
+      ],
+      "test": [
+        "Pick 20 thin hire pages, merge overlapping ones into 5 guides, and compare indexed pages and clicks over 30 days.",
+        "빈약한 채용 페이지 20개를 골라 겹치는 것을 가이드 5개로 합치고 30일간 색인 수와 클릭을 비교한다."
+      ],
+      "kpi": [
+        "Indexed pages and organic clicks per merged cluster",
+        "통합 묶음별 색인 페이지와 오거나이닉 클릭"
+      ],
+      "guardrail": [
+        "Total organic clicks from hire pages must not drop",
+        "채용 페이지 전체 오거나이닉 클릭이 줄지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "thin-hire-pages"
+        ],
+        "reviewTopics": [],
+        "pages": [],
+        "keywords": [
+          "hire programming it talent",
+          "hire a freelancer"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "loxala|loxi|loxala global|로잘라"
+    },
+    {
+      "id": "hire",
+      "name": [
+        "Hiring and talent",
+        "채용·인재"
+      ],
+      "color": "#2563eb",
+      "match": "hire (a |an )?(freelancer|developer|designer|talent)|hire freelancers?|find (a )?freelancer|freelancers? for hire"
+    },
+    {
+      "id": "jobs",
+      "name": [
+        "Freelance jobs",
+        "프리랜스 일자리"
+      ],
+      "color": "#7c3aed",
+      "match": "freelance jobs?|freelance (work|projects?)|remote jobs?|work from home jobs?"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Fees and cost",
+        "수수료·비용"
+      ],
+      "color": "#b45309",
+      "match": "freelance (rates?|pricing|cost|fees?)|how much .*freelanc|commission|service fee|withdrawal fee"
+    },
+    {
+      "id": "trust",
+      "name": [
+        "Trust and vetting",
+        "신뢰·검증"
+      ],
+      "color": "#be123c",
+      "match": "verified freelancers?|vetted freelancers?|is loxala legit|loxala reviews?|escrow|freelancer verification"
+    },
+    {
+      "id": "competitors",
+      "name": [
+        "Competitor comparisons",
+        "경쟁사 비교"
+      ],
+      "color": "#0f766e",
+      "match": "upwork|fiverr|toptal|contra|freelancer\\.com|peopleperhour|(vs|alternative to) (upwork|fiverr)"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "hire",
+    "jobs",
+    "pricing",
+    "trust",
+    "competitors",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

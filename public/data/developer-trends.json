@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-29",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-28%202026-12-26&q=ai%20agents%20for%20small%20business%2Cai%20agents%20for%20operations%2Cai%20agents%20for%20sales%2Cai%20agents%20for%20enterprise%2Cbusiness%20ai%20agents&hl=en-US",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Newly Emerging Business AI Agent Demand",
+    "ko": "새로 떠오르는 비즈니스 AI 에이전트 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-28",
+      "2026-11-26"
+    ]
+  },
+  "metric": "Google Trends search interest index (5 queries compared on one scale, 61-day peak = 100), 30-day daily average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 61일 최고치=100), 30일 일 평균",
+  "tested": 146,
+  "note": "Google Trends search interest, five queries compared on one scale (61-day peak = 100), daily average of the last 30 days (Nov 27 - Dec 26, 2026) vs the previous 30 days (Oct 28 - Nov 26, 2026). Loxala is a New York freelance marketplace (ID- and address-verified profiles, escrow, 0% freelancer commission, six fields including AI Services) hiring a Growth Marketing Manager to acquire both clients and freelancers. Queries were built from what the people who hire on that marketplace now search - businesses buying AI agents for a specific function - not from the company name. The whole category is compressed by the year-end holiday dip (base terms such as ai automation -16%, ai consulting -27%, ai agents for marketing -30%, n8n -13% all fell), yet this cluster broke out around Dec 9 and held through the final weeks, every query with a fully reported prior period (no zero-filled low-volume artifact). Final five re-measured in one joint run. Excluded: low-volume terms whose prior 30 days are mostly zero (vibe coding services, ai agent for small business, ai agents for legal/hr, fiverr alternatives, upwork alternatives, upwork scam) and fade spikes (upwork scam, ai agents for customer service).",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "ai agents for small business",
+      "en": "AI agents for small business",
+      "ko": "중소기업용 AI 에이전트",
+      "shortEn": "Small business",
+      "shortKo": "중소기업",
+      "prev": 11.4,
+      "last": 47.43,
+      "growth": 316.1,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai agents for operations",
+      "en": "AI agents for operations",
+      "ko": "운영용 AI 에이전트",
+      "shortEn": "Operations",
+      "shortKo": "운영",
+      "prev": 12.73,
+      "last": 47.73,
+      "growth": 274.9,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai agents for sales",
+      "en": "AI agents for sales",
+      "ko": "영업용 AI 에이전트",
+      "shortEn": "Sales",
+      "shortKo": "영업",
+      "prev": 17,
+      "last": 52.23,
+      "growth": 207.3,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai agents for enterprise",
+      "en": "AI agents for enterprise",
+      "ko": "엔터프라이즈 AI 에이전트",
+      "shortEn": "Enterprise",
+      "shortKo": "엔터프라이즈",
+      "prev": 11,
+      "last": 33.23,
+      "growth": 202.1,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "business ai agents",
+      "en": "Business AI agents",
+      "ko": "비즈니스 AI 에이전트",
+      "shortEn": "Business",
+      "shortKo": "비즈니스",
+      "prev": 35.63,
+      "last": 67.77,
+      "growth": 90.2,
+      "breakout": false
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "period": "2026-11",
+ "provider": "Vaneform",
+ "kind": "external estimate",
+ "rows": [
+  {
+   "name": "Loxala",
+   "domain": "loxala.com",
+   "visits": 0,
+   "mom": 0,
+   "search": null,
+   "direct": null,
+   "source": "",
+   "period": "2026-11",
+   "group": "base",
+   "note": "Vaneform's public estimate is 324 monthly visits (Nov 2026), below a usable comparison baseline; rivals are sized against the card's 250K reference.",
+   "vaneformVisits": 324
+  },
+  {
+   "name": "Lemon.io",
+   "domain": "lemon.io",
+   "visits": 223940,
+   "mom": null,
+   "search": 11.9,
+   "direct": 52.6,
+   "source": "https://vaneform.com/e/lemon-io",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Vetted marketplace for hiring remote software developers and AI/ML engineers for startups."
+  },
+  {
+   "name": "Kwork",
+   "domain": "kwork.com",
+   "visits": 218630,
+   "mom": -11.83,
+   "search": 20,
+   "direct": 57.5,
+   "source": "https://vaneform.com/e/kwork-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Fixed-price freelance services marketplace built on packaged \"kwork\" gigs from sellers across design, development, marketing and writing."
+  },
+  {
+   "name": "Designhill",
+   "domain": "designhill.com",
+   "visits": 184720,
+   "mom": -28.73,
+   "search": 49.1,
+   "direct": 34.5,
+   "source": "https://vaneform.com/e/designhill-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Crowdsourced design and freelance marketplace where clients run design contests and hire designers, writers and developers."
+  },
+  {
+   "name": "Malt",
+   "domain": "malt.com",
+   "visits": 524150,
+   "mom": null,
+   "search": 22.2,
+   "direct": 44.1,
+   "source": "https://vaneform.com/e/malt-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "European freelance marketplace connecting companies with independent consultants, developers and creatives."
+  },
+  {
+   "name": "Braintrust",
+   "domain": "usebraintrust.com",
+   "visits": 560890,
+   "mom": -23.08,
+   "search": 26.8,
+   "direct": 50.7,
+   "source": "https://vaneform.com/e/usebraintrust-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Vetted talent marketplace and AI-hiring platform; talent pays zero platform fees and enterprise buyers talk to sales."
+  },
+  {
+   "name": "Twine",
+   "domain": "twine.net",
+   "visits": 605760,
+   "mom": -4.51,
+   "search": 15.7,
+   "direct": 42.2,
+   "source": "https://vaneform.com/e/twine-net",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Freelance marketplace for creative, video, audio, marketing and engineering talent with a free Standard plan and a managed Business plan."
+  },
+  {
+   "name": "PeoplePerHour",
+   "domain": "peopleperhour.com",
+   "visits": 784240,
+   "mom": -11.58,
+   "search": 26.1,
+   "direct": 48.2,
+   "source": "https://vaneform.com/e/peopleperhour-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "UK-founded freelance marketplace for projects and hourly work across design, development, marketing and writing."
+  },
+  {
+   "name": "Fiverr",
+   "domain": "fiverr.com",
+   "visits": 26320000,
+   "mom": -16.13,
+   "search": 16.1,
+   "direct": 57.6,
+   "source": "https://vaneform.com/e/fiverr-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Productized freelance services marketplace where buyers order packaged \"gigs\" at fixed prices."
+  },
+  {
+   "name": "Upwork",
+   "domain": "upwork.com",
+   "visits": 29920000,
+   "mom": -10.98,
+   "search": 14.6,
+   "direct": 56.3,
+   "source": "https://vaneform.com/e/upwork-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Largest general freelance marketplace: hourly and fixed-price contracts, talent escrow and matching."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "Loxala",
+  "domain": "loxala.com",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Growth Marketing Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-29T13:01:38.190Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}
