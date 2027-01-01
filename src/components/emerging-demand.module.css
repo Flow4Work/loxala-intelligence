@@ -120,7 +120,7 @@
 }
 
 .category {
- max-inline-size: 9ch;
+ max-inline-size: 10ch;
  align-self: center;
  font-weight: 550;
  overflow-wrap: anywhere;
